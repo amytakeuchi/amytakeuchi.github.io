@@ -19,6 +19,7 @@ Predictive modeling and applied ML.
 [Explore Machine Learning →](machine-learning)
 
 ---
+
 ## Marketing Funnel Analytics Dashboard
 Delivered self-service Tableau dashboard analyzing seller acquisition funnel across 8K MQLs, 10 channels, and 25+ reps; uncovered social channel converting at half the funnel average and identified CRM instrumentation gap leaving 89.5% of lead drop-off unattributable by stage.
 <br>
@@ -28,15 +29,20 @@ Delivered self-service Tableau dashboard analyzing seller acquisition funnel acr
 </p>
 
 ---
+
 ## End-to-End Ecommerce Analytics Warehouse (dbt + BigQuery)
 Built a modular analytics engineering pipeline on Olist ecommerce data, transforming 100K+ transactional records into a tested star-schema warehouse with dbt (staging → intermediate → marts), enabling standardized KPIs across revenue, customer, product, and delivery performance analytics.
 <br>
 <a href="https://github.com/amytakeuchi/Olist-dbt-analytics-engineering">View code on Github</a>
 <br>
+
 ---
+
 ## AI Marketing Performance Agent
 Built a marketing performance agent that answers business questions in plain English — "Why did Meta ROAS decline in October?", "Where are users dropping off?", "How should I allocate a $50,000 budget?" — routing each question through a LangGraph workflow (interpret → validate data → analyse → narrate → propose → audit), with all calculations done by deterministic SQL/Python tools compiled from a governed semantic layer (metrics.yml in Postgres + dbt) rather than by the LLM. Claude only maps the question to a validated intent, never does the math or writes SQL, and every finding cites its evidence, with unverified causes labelled as hypotheses and limitations stated explicitly. Includes KPI comparison and driver decomposition, funnel analysis, and underperformer ranking, with budget changes as proposals only — role-checked human approval, guardrails, and an HMAC-signed token to an idempotent mock marketing API — for unattended reliability. Evaluated against planted ground truth on synthetic data: 210/210 metric calculations matched a pandas oracle, 8/8 root causes recovered, and 12/12 governance and safety checks passed across 281 tests.
+<br>
 <a href="https://github.com/amytakeuchi/ai-marketing-performance-agent/tree/main">View code on Github</a>
+<br>
 
 ---
 
