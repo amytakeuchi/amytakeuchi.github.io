@@ -47,6 +47,9 @@ Built a modular analytics engineering pipeline on Olist ecommerce data, transfor
 <br>
 <a href="https://github.com/amytakeuchi/ai-marketing-performance-agent/tree/main">View code on Github</a>
 <br>
+<p align="center">
+<img src="images/mai_image.png" title="Frontend UI">
+ </p>
 
 ---
 
